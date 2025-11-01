@@ -1,0 +1,10 @@
+# depslib dependency file v1.0
+1743445502 source:c:\users\hassa\desktop\tp_stl_ex2\main.cpp
+	<iostream>
+
+1761950731 source:c:\users\hassa\desktop\tp_stl_ex2\src\parking.cpp
+	"Parking.h"
+
+1761950721 c:\users\hassa\desktop\tp_stl_ex2\include\parking.h
+	<iostream>
+
